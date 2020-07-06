@@ -45,7 +45,7 @@ write image to SD card script.
 
 ```
 $ cd build/scripts
-$./mkmksd_recovery-linux.sh /dev/sdc ubuntu18044
+$ ./mkmksd_recovery-linux.sh /dev/sdc ubuntu18044
 ```
 
 Follow the prompt to write image to SD card.Wait for success prompt and remove the micro SD card from reader. 
